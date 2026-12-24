@@ -11,7 +11,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/leonc-how)
 [![Email](https://img.shields.io/badge/Email-333?style=flat-square&logo=gmail&logoColor=white)](mailto:leonchowny@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-EA4335?style=flat-square&logo=googledrive&logoColor=white)](https://LINK-TO-YOUR-RESUME)
 
 </div>
 
