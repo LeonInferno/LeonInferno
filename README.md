@@ -1,10 +1,10 @@
 <!-- ================= HEADER ================= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Leon%20Chow&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Software%20Engineer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Leon%20Chow&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer&descAlignY=58&descSize=18" width="100%" />
 
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Information+Systems+%40+Stony+Brook+University;Full-stack+dev+%E2%80%94+TypeScript%2C+Next.js%2C+Express;Hackathon+builder+%F0%9F%8F%86;Open+to+Software+Engineering+internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Computer+Science+%40+Stony+Brook+University;Full-stack+dev+%E2%80%94+TypeScript%2C+Next.js%2C+Express;Hackathon+builder+%F0%9F%8F%86;Open+to+Software+Engineering+internships" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -23,13 +23,13 @@
 - 🎯 Looking for **Software Engineering internships**
 
 ---
- 
+
 ### 🏆 Hackathon Wins
- 
+
 | | Result | Hackathon | Project |
 |:---:|---|---|---|
 | 🥈 | **2nd Place** | Columbia DivHacks - Capital One Track | [RentEscrow](https://devpost.com/software/rentescrow-nthfwb) |
- 
+
 ---
 
 ### 🛠️ Tech Stack
