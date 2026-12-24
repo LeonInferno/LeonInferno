@@ -19,7 +19,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **B.S. Information Systems** @ Stony Brook University — Class of 2029
+- 🎓 **B.S. Computer Science** @ Stony Brook University
 - 🛠️ **IT Student Assistant** @ SBU Dept. of Mathematics — run the Linux/Apache/MySQL stack behind Math Placement Exams for hundreds of students each semester
 - 🎯 Looking for **Software Engineering internships**
 
